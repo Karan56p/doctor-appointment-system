@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login - Doctor Appointment System</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #87ceeb, #00bfff);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .login-container {
+      background: rgba(255, 255, 255, 0.95);
+      padding: 2.5rem 3rem;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      width: 350px;
+      text-align: center;
+    }
+    h2 {
+      margin-bottom: 1.8rem;
+      color: #007acc;
+      font-weight: 700;
+      font-size: 2rem;
+      letter-spacing: 1px;
+    }
+    label {
+      display: block;
+      margin-bottom: 0.4rem;
+      color: #007acc;
+      font-weight: 600;
+      text-align: left;
+      font-size: 0.95rem;
+    }
+    input[type="text"],
+    input[type="password"],
+    select {
+      width: 100%;
+      padding: 0.55rem 0.75rem;
+      margin-bottom: 1.3rem;
+      border: 2px solid #00aaff;
+      border-radius: 6px;
+      font-size: 1rem;
+      transition: border-color 0.3s ease;
+      outline: none;
+      color: #333;
+    }
+    input[type="text"]:focus,
+    input[type="password"]:focus,
+    select:focus {
+      border-color: #007acc;
+      box-shadow: 0 0 8px #007acc88;
+    }
+    .btn {
+      width: 100%;
+      padding: 0.65rem;
+      border: none;
+      border-radius: 8px;
+      font-size: 1.15rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 4px 12px #007accaa;
+      transition: background-color 0.3s ease, box-shadow 0.3s ease;
+      margin-bottom: 1rem;
+    }
+    .btn-primary {
+      background-color: #007acc;
+      color: white;
+    }
+    .btn-primary:hover {
+      background-color: #005f99;
+      box-shadow: 0 6px 16px #005f9988;
+    }
+    .btn-secondary {
+      background-color: #00aaff;
+      color: white;
+    }
+    .btn-secondary:hover {
+      background-color: #008fcc;
+      box-shadow: 0 6px 16px #008fcc88;
+    }
+    .btn-tertiary {
+      background-color: #e0f0ff;
+      color: #007acc;
+      font-weight: 600;
+      box-shadow: none;
+    }
+    .btn-tertiary:hover {
+      background-color: #c0e0ff;
+      box-shadow: none;
+    }
+    .register-link {
+      margin-top: 0.5rem;
+      font-size: 0.95rem;
+      color: #005f99;
+    }
+    .register-link a {
+      color: #00aaff;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .register-link a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <h2>Login</h2>
+    <form>
+      <label for="username">Username</label>
+      <input type="text" id="username" placeholder="Enter username" required />
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter password" required />
+
+      <label for="role">Login as</label>
+      <select id="role" required>
+        <option value="" disabled selected>Select role</option>
+        <option value="doctor">Doctor</option>
+        <option value="patient">Patient</option>
+      </select>
+
+      <button type="submit" class="btn btn-primary">Login</button>
+      <button type="button" class="btn btn-secondary" onclick="alert('Redirect to Register page')">Register</button>
+      <button type="button" class="btn btn-tertiary" onclick="alert('Redirect to Forgot Password page')">Forgot Password?</button>
+    </form>
+  </div>
+</body>
+</html>

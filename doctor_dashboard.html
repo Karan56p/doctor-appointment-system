@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Doctor Dashboard</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #eef2f7;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #007bff;
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+    }
+    header a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    main {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #333;
+      margin-bottom: 1rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    th, td {
+      padding: 1rem;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+    th {
+      background-color: #007bff;
+      color: white;
+    }
+    tr:hover {
+      background-color: #f1f7ff;
+    }
+    .status {
+      padding: 0.3rem 0.6rem;
+      border-radius: 4px;
+      color: white;
+      font-weight: bold;
+      font-size: 0.9rem;
+      display: inline-block;
+    }
+    .status.pending {
+      background-color: #ffc107;
+    }
+    .status.confirmed {
+      background-color: #28a745;
+    }
+    .status.cancelled {
+      background-color: #dc3545;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Doctor Dashboard</h1>
+    <a href="#">Logout</a>
+  </header>
+  <main>
+    <h2>Appointments</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Patient</th>
+          <th>Date & Time</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>John Doe</td>
+          <td>2024-07-01 10:00 AM</td>
+          <td><span class="status pending">Pending</span></td>
+        </tr>
+        <tr>
+          <td>Jane Smith</td>
+          <td>2024-07-01 11:30 AM</td>
+          <td><span class="status confirmed">Confirmed</span></td>
+        </tr>
+        <tr>
+          <td>Michael Brown</td>
+          <td>2024-07-02 02:00 PM</td>
+          <td><span class="status cancelled">Cancelled</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>

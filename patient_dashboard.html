@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Patient Dashboard</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #eef2f7;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #007bff;
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+    }
+    header a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    main {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #333;
+      margin-bottom: 1rem;
+    }
+    form {
+      background: white;
+      padding: 1rem 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      margin-bottom: 2rem;
+    }
+    label {
+      display: block;
+      margin-bottom: 0.3rem;
+      font-weight: bold;
+      color: #555;
+    }
+    select, input[type="datetime-local"] {
+      width: 100%;
+      padding: 0.5rem;
+      margin-bottom: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 1rem;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 0.6rem 1.2rem;
+      border-radius: 4px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    th, td {
+      padding: 1rem;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+    th {
+      background-color: #007bff;
+      color: white;
+    }
+    tr:hover {
+      background-color: #f1f7ff;
+    }
+    .status {
+      padding: 0.3rem 0.6rem;
+      border-radius: 4px;
+      color: white;
+      font-weight: bold;
+      font-size: 0.9rem;
+      display: inline-block;
+    }
+    .status.pending {
+      background-color: #ffc107;
+    }
+    .status.confirmed {
+      background-color: #28a745;
+    }
+    .status.cancelled {
+      background-color: #dc3545;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Patient Dashboard</h1>
+    <a href="#">Logout</a>
+  </header>
+  <main>
+    <h2>Book Appointment</h2>
+    <form>
+      <label for="doctor">Select Doctor</label>
+      <select id="doctor" required>
+        <option value="" disabled selected>Select a doctor</option>
+        <option value="1">Dr. Alice Johnson</option>
+        <option value="2">Dr. Robert Lee</option>
+        <option value="3">Dr. Maria Garcia</option>
+      </select>
+
+      <label for="appointment-date">Appointment Date & Time</label>
+      <input type="datetime-local" id="appointment-date" required />
+
+      <button type="submit">Book Appointment</button>
+    </form>
+
+    <h2>Your Appointments</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Doctor</th>
+          <th>Date & Time</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Dr. Alice Johnson</td>
+          <td>2024-07-01 10:00 AM</td>
+          <td><span class="status pending">Pending</span></td>
+        </tr>
+        <tr>
+          <td>Dr. Robert Lee</td>
+          <td>2024-07-02 02:30 PM</td>
+          <td><span class="status confirmed">Confirmed</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>
